@@ -7,7 +7,7 @@
 
 ### Aspiring Computer Scientist
 
-**Building things that matter.**
+**Change things, not yourself.**
 
 </div>
 
