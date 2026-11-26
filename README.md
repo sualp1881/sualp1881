@@ -34,11 +34,7 @@ A platform connecting people's skills and interests with meaningful problems wor
 
 ## 03 / TECH STACK
 
-<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cs,html,css,git,github,vscode&theme=dark" alt="Technologies">
-
-</div>
 
 ## 04 / GITHUB STATS
 
