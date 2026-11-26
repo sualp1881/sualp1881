@@ -32,11 +32,8 @@ A platform connecting people's skills and interests with meaningful problems wor
 
 *Currently in development.*
 
-## 03 / TECH STACK
 
-
-
-## 04 / GITHUB STATS
+## 03 / GITHUB STATS
 
 <div align="center">
 
