@@ -19,7 +19,7 @@ Hi, I'm Sualp.
 
 I'm interested in computer science, software development, and building meaningful projects.
 
-- Currently learning Python and C#
+- Currently learning Python and JavaScript
 - Exploring Web Development
 - Interested in Software Engineering
 - Building **Creovate**
